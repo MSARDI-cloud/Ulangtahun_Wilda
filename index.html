@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Wilda Marhamah Lubis</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Musik Latar: hanya satu elemen audio -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="musik3.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung pemutar audio.
+    </audio>
+
+    <!-- Container Efek Hati & Kelopak -->
+    <div id="floating-container"></div>
+
+    <!-- 1. HALAMAN PEMBUKA -->
+    <div id="hero-screen">
+        <div class="gift-card">
+
+            <p class="hero-subtitle">Ada Sesuatu Dari Abang Buat Wilda</p>
+            <h1 class="hero-title">Hallow Boru</h1>
+
+            <!-- Kotak Hadiah -->
+            <button type="button"
+                    class="gift-box-wrapper"
+                    id="open-btn"
+                    aria-label="Buka kotak hadiah">
+
+                <div class="gift-glow"></div>
+
+                <div class="gift-box" id="gift-box">
+
+                    <canvas id="gift-still-canvas"
+                            class="gift-gif-img"
+                            aria-hidden="true"></canvas>
+
+                    <img id="gift-animated-gif"
+                         src="Animasi Kotak Hadiah Biru Bercahaya.gif"
+                         alt="Kotak hadiah biru bercahaya untuk Wilda"
+                         class="gift-gif-img gift-gif-live">
+
+                    <div class="gift-flash" id="gift-flash"></div>
+
+                </div>
+
+                <span class="gift-cta">
+                    <span>Buka Dulu Ya Boru</span>
+                </span>
+
+            </button>
+
+        </div>
+    </div>
+
+    <!-- 2. KONTEN UTAMA -->
+    <main id="main-content">
+
+        <!-- Header Pembuka -->
+        <header class="main-header">
+
+            <span class="badge-soft">Special For wilda ☁️</span>
+
+            <h1>Selamat Ulang Tahun</h1>
+            <h1>Wilda Marhamah Lubis</h1>
+
+            <p>
+                Ternyata Boru Lubis Yang Cantik ini Sudah Berumur 21 Tahun yaaa.....
+            </p>
+
+            <p class="header-subnote">
+                Semoga hari-harimu selalu secerah langit biru,
+                penuh tawa, dan nggak pernah kehabisan alasan
+                buat bahagia. 💙
+            </p>
+
+        </header>
+
+        <div class="container">
+
+            <!-- 3. GALERI KENANGAN -->
+            <section id="gallery-section">
+
+                <div class="section-title">
+                    <h2>Galeri Foto Kamu</h2>
+                    <p>Beberapa potongan momen yang mungkin buat kamu tersenyum</p>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="polaroid-grid">
+
+                    <!-- Foto 1 -->
+                    <div class="polaroid-card">
+                        <img src="Cwekdio3.jpeg"
+                             alt="Foto Wilda 1"
+                             class="polaroid-img">
+
+                        <p class="polaroid-caption">Si Manis</p>
+                        <span class="polaroid-date">Senyuman yg buat candu</span>
+                    </div>
+
+                    <!-- Foto 2 -->
+                    <div class="polaroid-card">
+                        <img src="Cwekdio1.jpeg"
+                             alt="Foto Wilda 2"
+                             class="polaroid-img">
+
+                        <p class="polaroid-caption">Si Imut</p>
+                        <span class="polaroid-date">Selalu bikin tenang</span>
+                    </div>
+
+                    <!-- Foto 3 -->
+                    <div class="polaroid-card">
+                        <img src="Cwekdio2.jpeg"
+                             alt="Foto Wilda 3"
+                             class="polaroid-img">
+
+                        <p class="polaroid-caption">Always Be Smile Like This</p>
+                        <span class="polaroid-date">Hari ini, esok dan seterusnya</span>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 4. ALASAN BERSYUKUR -->
+            <section id="reasons-section">
+
+                <div class="section-title">
+                    <h2>Alasan Kamu Itu Terbaik</h2>
+                    <p>Coba klik setiap kartu di bawah ini untuk membuka pesan kecilnya ya!</p>
+                    <div class="title-divider"></div>
+                </div>
+
+                <div class="reasons-grid">
+
+                    <!-- Kartu 1 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">☁️</div>
+                            <h3>Alasan #1</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena Kehadiran Nya Selalu Membawa Kebahagiaan.
+                                Ada Saja Hal Kecil Dari Wilda Yang Bisa Buat
+                                Suasana Jadi Lebih Menyenangkan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 2 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">✨</div>
+                            <h3>Alasan #2</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena senyuman mu yang tulus itu seperti
+                                langit pagi yang cerah—selalu membawa energi
+                                positif Ketika Dunia Tidak Baik" Saja.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 3 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">🕊️</div>
+                            <h3>Alasan #3</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena Kamu Kuat Meskipun Tidak Selalu Terlihat.
+                                Kita Tahu Bahwa Tidak Semua Proses Hidupnya Mudah,
+                                Tetapi Wilda Tetap Berusaha Melewati Semuanya
+                                Dengan Caranya Sendiri.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 4 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">🌸</div>
+                            <h3>Alasan #4</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena Kamu Menjadi Diri Sendiri.
+                                Wilda Tidak Harus Menjadi Orang Lain Untuk
+                                Terlihat Istimewa. Justru Segala Keunikan,
+                                Tingkah Lucu, Dan Lainnya Yg Membuat Berbeda.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 5 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">💫</div>
+                            <h3>Alasan #5</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena kamu Berharga Bagi Orang" Di Sekitarnya.
+                                Mungkin Wilda Tidak Selalu Menyadari Betapa
+                                Berartinya Kamu, Tetapi Kehadiran Nya Sudah
+                                Memberikan Banyak Warna Dalam Kehidupan
+                                Orang Lain Salah Satunya Abang hehe.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kartu 6 -->
+                    <div class="reason-card" onclick="revealReason(this)">
+                        <div class="reason-front">
+                            <div class="icon-circle">💫</div>
+                            <h3>Alasan #6</h3>
+                            <span>Klik untuk membuka</span>
+                        </div>
+
+                        <div class="reason-back">
+                            <span class="mini-heart">💙</span>
+                            <p>
+                                Karena di dunia yang amat sangat luas ini,
+                                Bersyukur bgt Bisa ketemu sama sosok wanita
+                                bernama Wilda. Dan Kalau Boleh, Abang Ingin bgt
+                                Terus Ada Dalam Setiap Cerita,Proses,
+                                Kebahagiaan,Maupun Kesedihan Wilda.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 5. PERTANYAAN TERAKHIR -->
+            <section id="question-section">
+
+                <div class="question-box">
+
+                    <h2>Satu Pertanyaan Terakhir...</h2>
+
+                    <p>
+                        Ada Hadiah Penutup Buat Wilda, Mau Lihat Ngga Boru?
+                    </p>
+
+                    <div class="btn-group">
+                        <button class="btn-sky" id="yes-btn">
+                            Mau Banget! 💙
+                        </button>
+
+                        <button class="btn-secondary" id="shy-btn">
+                            Pikir-pikir dulu deh
+                        </button>
+                    </div>
+
+                    <div id="sweet-response" class="sweet-response">
+
+                        <div class="flower-gift">
+
+                            <div class="bouquet-frame"
+                                 id="bouquet-trigger"
+                                 role="button"
+                                 tabindex="0"
+                                 aria-label="Klik bunga untuk membuka surat">
+
+                                <img src="Buket_Mewah_Biru_dan_Putih-remover-bg.png"
+                                     alt="Buket mawar biru dan putih untuk Wilda"
+                                     class="bouquet-img"
+                                     onerror="handleBouquetError(this)">
+
+                                <p class="bouquet-fallback"
+                                   id="bouquet-fallback"
+                                   hidden>
+                                    File gambar belum ketemu. Cek nama & folder
+                                    <b>Buket_Mewah_Biru_dan_Putih-remover-bg.png</b>.
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <h3>Yeay! Buket buat Wilda 💙</h3>
+
+                        <p class="flower-note">
+                            “Bunganya nggak bakal layu, sama kayak sayang
+                            abang ke boru.” ☁️✨
+                        </p>
+
+                        <p class="bouquet-hint" id="bouquet-hint">
+                            diklik dong boru bunganya, ada sesuatu buat boru
+                        </p>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        Dibuat dengan penuh
+        <span>ketulusan & rasa sayang</span>
+        khusus untuk wilda 💙
+    </footer>
+
+    <!-- Modal Surat -->
+    <div class="letter-modal" id="letter-modal" aria-hidden="true">
+
+        <div class="letter-modal-backdrop" id="letter-modal-backdrop"></div>
+
+        <div class="letter-modal-card"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="letter-modal-title">
+
+            <button type="button"
+                    class="letter-close-btn"
+                    id="letter-close-btn"
+                    aria-label="Tutup surat">
+                ✕
+            </button>
+
+            <div class="section-title bouquet-letter-title">
+                <h2 id="letter-modal-title">Ada Surat Nihh</h2>
+
+                <p>
+                    Dari Abang Manurung Untuk Boru Lubis Yang Imut Ini
+                </p>
+
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="letter-box bouquet-letter-box">
+
+                <div class="letter-content">
+                    <span id="typewriter-text"></span>
+                    <span class="cursor" id="typewriter-cursor"></span>
+                </div>
+
+                <div class="letter-signature" id="letter-signature">
+                    — From: Dio Ferrari Manurung💙
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
